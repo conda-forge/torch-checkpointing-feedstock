@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.1"
+  version: "0.1.2"
 
 package:
   name: torch-checkpointing
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/torch-checkpointing/torch_checkpointing-${{ version }}.tar.gz
-  sha256: 2fe62fc62100af5059a54f158c741aa1a50255e6ea03d0a1c8f4f8de03f136a0
+  sha256: d86ffed5b6740b9beece69de60922c403608030240fe553c4c4019ade49a372c
 
 build:
   number: 0
