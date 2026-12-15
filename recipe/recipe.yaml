@@ -22,6 +22,7 @@ requirements:
     - setuptools >=42.0
     - wheel
     - pip
+    - uv-build
   run:
     - python >=${{ python_min }}
     - pytorch >=2.6.0
